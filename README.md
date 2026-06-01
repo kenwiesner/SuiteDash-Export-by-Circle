@@ -39,3 +39,7 @@ python3 export_clients_by_circle.py --fields uid,first_name,last_name,email,phon
 ```
 
 Contacts in multiple Circles are written to each matching Circle CSV. The script only exports contacts whose SuiteDash `role` is `Client`.
+
+## Disclaimer
+
+This code is provided as-is, without warranty or guarantee of any kind. You are responsible for reviewing, testing, and using it appropriately for your SuiteDash account and data.
